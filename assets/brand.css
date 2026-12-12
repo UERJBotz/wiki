@@ -1,0 +1,192 @@
+:root {
+  --uerjbotz-red: #da291c;
+  --uerjbotz-cornell-red: #b31b1b;
+  --uerjbotz-vermilion: #f9423a;
+  --uerjbotz-black: #2d2926;
+  --uerjbotz-white: #f2f3f4;
+}
+
+html,
+body {
+  background: var(--uerjbotz-white);
+  color: var(--uerjbotz-black);
+  font-family: "Roboto", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--uerjbotz-black);
+  font-family: "Teachers", "Roboto", sans-serif;
+  letter-spacing: -0.01em;
+}
+
+a,
+.git-wiki-page a {
+  color: var(--uerjbotz-cornell-red);
+}
+
+a:hover,
+.git-wiki-page a:hover {
+  color: var(--uerjbotz-red);
+}
+
+#git-wiki-sidebar {
+  background: var(--uerjbotz-black);
+  color: var(--uerjbotz-white);
+  padding: 1.25rem 1rem;
+  min-height: 100vh;
+}
+
+#git-wiki-sidebar a,
+#git-wiki-sidebar h1,
+#git-wiki-sidebar p,
+#git-wiki-sidebar li {
+  color: var(--uerjbotz-white);
+}
+
+.git-wiki-main-logo {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid rgba(242, 243, 244, 0.2);
+}
+
+.git-wiki-main-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 96px;
+  object-fit: contain;
+  object-position: left center;
+  margin-bottom: 0.75rem;
+}
+
+.git-wiki-main-logo h1,
+.git-wiki-main-logo p {
+  display: none;
+}
+
+#git-wiki-sidebar ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#git-wiki-sidebar li {
+  margin: 0.35rem 0;
+}
+
+#git-wiki-sidebar li a {
+  display: block;
+  padding: 0.55rem 0.75rem;
+  border-left: 3px solid transparent;
+  border-radius: 2px;
+  font-family: "Teachers", "Roboto", sans-serif;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#git-wiki-sidebar li a:hover {
+  background: var(--uerjbotz-red);
+  border-left-color: var(--uerjbotz-vermilion);
+  color: #fff;
+}
+
+.git-wiki-page {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 2.5rem 2.75rem 4rem;
+  background: var(--uerjbotz-white);
+}
+
+#git-wiki-content {
+  line-height: 1.65;
+}
+
+#git-wiki-content hr {
+  border-top: 2px solid var(--uerjbotz-red);
+  opacity: 0.25;
+}
+
+#git-wiki-content table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid rgba(45, 41, 38, 0.18);
+}
+
+#git-wiki-content th {
+  background: var(--uerjbotz-black);
+  color: #fff;
+}
+
+#git-wiki-content th,
+#git-wiki-content td {
+  border-right: 1px solid rgba(45, 41, 38, 0.12);
+  border-bottom: 1px solid rgba(45, 41, 38, 0.12);
+  padding: 0.65rem 0.8rem;
+}
+
+#git-wiki-content code,
+#git-wiki-content pre {
+  background: #e7e8e9;
+  color: var(--uerjbotz-black);
+  border-radius: 4px;
+}
+
+#git-wiki-content blockquote {
+  border-left: 4px solid var(--uerjbotz-red);
+  background: rgba(218, 41, 28, 0.06);
+  color: var(--uerjbotz-black);
+  padding: 0.75rem 1rem;
+}
+
+#git-wiki-mobile-header {
+  background: var(--uerjbotz-black);
+  color: var(--uerjbotz-white);
+  border-bottom: 3px solid var(--uerjbotz-red);
+  padding: 0.35rem 0.5rem;
+}
+
+#git-wiki-mobile-header a {
+  color: var(--uerjbotz-white);
+  font-family: "Teachers", "Roboto", sans-serif;
+}
+
+#git-wiki-mobile-header img {
+  content: url("brand/icon-white.png");
+  width: 38px !important;
+  height: 38px;
+  object-fit: contain;
+  background: var(--uerjbotz-white);
+  border-radius: 50%;
+  margin-right: 0.5rem;
+  padding: 3px;
+}
+
+button,
+.btn,
+.w3-button {
+  border-radius: 4px;
+  font-family: "Teachers", "Roboto", sans-serif;
+  font-weight: 600;
+}
+
+.btn-primary,
+.w3-red {
+  background: var(--uerjbotz-red) !important;
+  border-color: var(--uerjbotz-red) !important;
+  color: #fff !important;
+}
+
+@media (max-width: 992px) {
+  #git-wiki-sidebar {
+    min-height: 100%;
+  }
+
+  .git-wiki-page {
+    padding: 1.5rem 1.25rem 3rem;
+  }
+}
